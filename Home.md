@@ -1,5 +1,5 @@
 Welcome to the API-Documentation-Sandbox wiki!
-'''{
+```{
     "object": "balance",
     "available": [
         {
@@ -20,4 +20,4 @@ Welcome to the API-Documentation-Sandbox wiki!
             }
         }
     ]
-}'''
+}```
